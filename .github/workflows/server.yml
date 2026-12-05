@@ -15,9 +15,9 @@ jobs:
       matrix:
         include:
           # Ubuntu 22.04 keeps the glibc 2.35 baseline for the native SQLite binding.
-          - runner: blacksmith-4vcpu-ubuntu-2204
+          - runner: ubuntu-22.04
             arch: x64
-          - runner: blacksmith-4vcpu-ubuntu-2204-arm
+          - runner: ubuntu-22.04-arm
             arch: arm64
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 15
@@ -53,9 +53,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - runner: blacksmith-4vcpu-ubuntu-2204
+          - runner: ubuntu-22.04
             arch: x64
-          - runner: blacksmith-4vcpu-ubuntu-2204-arm
+          - runner: ubuntu-22.04-arm
             arch: arm64
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
